@@ -1,0 +1,26 @@
+{
+  "name": "pfms-frontend",
+  "version": "1.0.0",
+  "description": "Personal Finance Management System frontend built with Vite and Chart.js",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "pfms",
+    "finance",
+    "vite",
+    "chart.js",
+    "frontend"
+  ],
+  "author": "niyodushima",
+  "license": "ISC",
+  "dependencies": {
+    "chart.js": "^4.5.1"
+  },
+  "devDependencies": {
+    "vite": "^4.5.0"
+  }
+}

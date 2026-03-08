@@ -1,11 +1,11 @@
-const mongoose = require('mongoose');
+import mongoose from "mongoose";
 
 const transactionSchema = new mongoose.Schema({
-  type: { type: String, enum: ['income', 'expense'], required: true },
-  category: { type: String, required: true },
-  amount: { type: Number, required: true },
-  note: { type: String },
-  date: { type: Date, default: Date.now }
+  description: { type: String, required: true },
+  amount: { type: Number, required: true }, // stored as numeric RWF
+  type: { type: String, enum: ["income", "expense"], required: true },
+  date: { type: Date, default: Date.now },
+  userId: { type: mongoose.Schema.Types.ObjectId, ref: "User", required: true }
 });
 
-module.exports = mongoose.model('Transaction', transactionSchema);
+export default mongoose.model("Transaction", transactionSchema);

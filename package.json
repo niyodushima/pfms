@@ -1,19 +1,33 @@
 {
   "name": "pfms-backend",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Personal Finance Management System backend with authentication and transactions",
+  "main": "src/server.js",
+  "type": "module",
   "scripts": {
     "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "pfms",
+    "finance",
+    "express",
+    "mongodb",
+    "jwt",
+    "backend"
+  ],
+  "author": "niyodushima",
   "license": "ISC",
   "dependencies": {
+    "bcryptjs": "^2.4.3",
     "cors": "^2.8.6",
-    "dotenv": "^17.2.3",
-    "express": "^5.2.1",
-    "mongoose": "^9.1.5"
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^6.13.9"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
   }
 }
