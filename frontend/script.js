@@ -279,7 +279,7 @@ function updateGraphics(balance) {
   if (!img || !text) return;
 
   if (balance >= 0) {
-    img.src = "images/piggy-bank.png";
+    img.src = "images/bgg.png";
     text.textContent = "Great job! You're saving money.";
   } else {
     img.src = "images/expense-warning.png";
